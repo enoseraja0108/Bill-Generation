@@ -1,0 +1,9 @@
+-r requirements.txt
+```
+> ⚠️ Better to just **delete `requirement.txt`** entirely — it was causing recursive install errors.
+
+---
+
+### 📄 4. Create `Procfile` (for Render & Railway)
+```
+web: gunicorn wsgi:application
